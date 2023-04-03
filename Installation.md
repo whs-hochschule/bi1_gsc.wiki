@@ -26,7 +26,6 @@ Hier kannst du prüfen, ob es neue Versionen gibt: [Ubuntu Packages For R](https
 
 ```shell
 sudo apt install -y r-base r-base-core r-recommended r-base-dev gdebi-core build-essential libcurl4-gnutls-dev libxml2-dev libssl-dev
-sudo apt-get install gdebi-core
 ```
 
 4. Installiere R-Studio Server
